@@ -1633,6 +1633,16 @@ svg {
   border-color: rgba(243, 200, 120, 0.45);
   background: rgba(243, 200, 120, 0.14);
 }
+.cell__hint-ico--assoc {
+  color: var(--accent);
+  border-color: rgba(var(--accent-rgb), 0.42);
+  background: rgba(var(--accent-rgb), 0.13);
+}
+.cell__assoc-icon {
+  color: var(--accent);
+  border-color: rgba(var(--accent-rgb), 0.42);
+  background: rgba(var(--accent-rgb), 0.13);
+}
 .cell__word {
   display: block;
   max-width: 100%;
@@ -1731,6 +1741,25 @@ svg {
   opacity: 0.95;
 }
 
+/* Ступень с подсказкой-ассоциацией */
+.pyr-cell.is-associated {
+  border-color: rgba(var(--accent-rgb), 0.56);
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 0%, rgba(var(--accent-rgb), 0.2), transparent 72%),
+    linear-gradient(155deg, rgba(var(--accent-rgb), 0.15), rgba(255, 255, 255, 0.025));
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 0 26px rgba(var(--accent-rgb), 0.1);
+  animation: hintReveal 0.62s var(--ease-out) both;
+}
+.pyr-cell.is-associated .cell__rank {
+  border-color: rgba(var(--accent-rgb), 0.42);
+  background: rgba(var(--accent-rgb), 0.16);
+  color: var(--gold-pale);
+}
+.pyr-cell.is-associated .cell__points {
+  color: var(--accent);
+  opacity: 0.95;
+}
+
 /* Режим выбора слова для подсказки */
 .pyramid.is-hinting .pyr-cell:not(.is-open) {
   cursor: pointer;
@@ -1743,7 +1772,8 @@ svg {
 .pyramid.is-hinting .pyr-cell:not(.is-open) .cell__idle {
   display: none;
 }
-.pyramid.is-hinting .pyr-cell:not(.is-open) .cell__hint-ico {
+.pyramid.is-hinting[data-hint-mode="letter"] .pyr-cell:not(.is-open) .cell__hint-ico--letter,
+.pyramid.is-hinting[data-hint-mode="association"] .pyr-cell:not(.is-open) .cell__hint-ico--assoc {
   display: grid;
   animation: iconBob 1.2s ease-in-out infinite;
 }
@@ -1797,9 +1827,80 @@ svg {
   background: var(--mint);
   box-shadow: 0 0 8px rgba(123, 224, 195, 0.6);
 }
+.legend-dot--associated {
+  background: var(--accent);
+  box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.65);
+}
 .legend-dot--open {
   background: var(--gold-strong);
   box-shadow: 0 0 8px rgba(243, 200, 120, 0.65);
+}
+
+/* Карточка с ассоциацией для выбранного слова */
+.clue-card {
+  margin-top: 14px;
+  padding: 13px 16px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(var(--accent-rgb), 0.34);
+  background:
+    radial-gradient(ellipse 60% 130% at 0% 0%, rgba(var(--accent-rgb), 0.16), transparent 70%),
+    rgba(4, 14, 28, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  animation: fadeIn 0.3s ease both;
+}
+.clue-card__head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 7px;
+}
+.clue-card__icon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  border: 1px solid rgba(var(--accent-rgb), 0.35);
+  background: rgba(var(--accent-rgb), 0.14);
+  color: var(--accent);
+}
+.clue-card__icon .icon {
+  width: 16px;
+  height: 16px;
+}
+.clue-card__label {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.clue-card__label b {
+  color: var(--accent);
+  font-weight: 800;
+}
+.clue-card__points {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(243, 200, 120, 0.28);
+  background: rgba(243, 200, 120, 0.08);
+  color: var(--gold-strong);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.clue-card__text {
+  margin: 0;
+  color: #fff4df;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.55;
 }
 
 /* --- Очки и жизни --- */
@@ -1968,21 +2069,27 @@ svg {
   border-color: rgba(243, 200, 120, 0.48);
 }
 
-/* --- Подсказка и попытки --- */
+/* --- Подсказки и попытки --- */
 .side-extra {
   grid-area: extra;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
+  min-width: 0;
+}
+.hints-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
   min-width: 0;
 }
 .hint-btn {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 11px;
   width: 100%;
-  padding: 13px 15px;
-  border-radius: 20px;
+  padding: 12px 14px;
+  border-radius: 19px;
   color: var(--ink);
   font-family: var(--font-body);
   text-align: left;
@@ -2009,26 +2116,38 @@ svg {
 .hint-btn__icon {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 38px;
+  height: 38px;
   flex-shrink: 0;
-  border-radius: 13px;
+  border-radius: 12px;
   border: 1px solid rgba(243, 200, 120, 0.32);
   background: rgba(243, 200, 120, 0.12);
   color: var(--gold-strong);
-  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
 }
 .hint-btn__icon .icon {
-  width: 20px;
-  height: 20px;
+  width: 19px;
+  height: 19px;
+}
+.hint-btn__icon--assoc {
+  border-color: rgba(var(--accent-rgb), 0.34);
+  background: rgba(var(--accent-rgb), 0.13);
+  color: var(--accent);
 }
 .hint-btn:hover:not(:disabled) .hint-btn__icon {
   background: rgba(243, 200, 120, 0.2);
   transform: rotate(-6deg) scale(1.04);
 }
+.hint-btn:hover:not(:disabled) .hint-btn__icon--assoc {
+  background: rgba(var(--accent-rgb), 0.22);
+}
 .hint-btn.is-active .hint-btn__icon {
   background: var(--gold);
   color: #2a1908;
+}
+.hint-btn.is-active .hint-btn__icon--assoc {
+  background: var(--accent);
+  color: #14233a;
 }
 .hint-btn__text {
   flex: 1 1 auto;
@@ -2880,9 +2999,13 @@ svg {
     font-size: clamp(0.88rem, 1.65vw, 0.99rem);
   }
   .side-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .hints-group {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: stretch;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .hint-btn {
@@ -3317,8 +3440,31 @@ svg {
     font-size: 8.5px;
     letter-spacing: 0.06em;
   }
+  .clue-card {
+    margin-top: 10px;
+    padding: 11px 12px 12px;
+    border-radius: 14px;
+  }
+  .clue-card__icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+  }
+  .clue-card__label {
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+  }
+  .clue-card__text {
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
 
   .side-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hints-group {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -3468,6 +3614,15 @@ svg {
   .board-legend {
     gap: 5px 9px;
     font-size: 8px;
+  }
+}
+
+@media (max-width: 370px) {
+  .board-legend {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    gap: 6px 16px;
   }
 }
 

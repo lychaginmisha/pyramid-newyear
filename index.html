@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Пирамида — уютная новогодняя игра: разгадайте топ-10 слов на праздничную тему, берегите три жизни и используйте подсказку.">
+  <meta name="description" content="Пирамида — уютная новогодняя игра: разгадайте топ-10 слов на праздничную тему, берегите три жизни и используйте две подсказки.">
   <meta name="theme-color" content="#071426">
   <title>Пирамида — новогодняя словесная игра</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -45,6 +45,10 @@
         <circle cx="12" cy="12" r="9"/>
         <path d="M9.6 9.2a2.5 2.5 0 1 1 4.1 1.9c-.9.6-1.7 1.2-1.7 2.4"/>
         <circle cx="12" cy="17" r=".9" fill="currentColor" stroke="none"/>
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M4.5 5h15A1.5 1.5 0 0 1 21 6.5v8.6a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.7v-3.7h-1A1.5 1.5 0 0 1 3 15.1V6.5A1.5 1.5 0 0 1 4.5 5z"/>
+        <path d="M7.5 9.2h9M7.5 12.6h5.5"/>
       </symbol>
       <symbol id="i-shuffle" viewBox="0 0 24 24">
         <path d="M16 3h5v5"/>
@@ -179,7 +183,7 @@
               <span class="hero__title-main">Пирамида</span>
             </h1>
             <p class="hero__lead">
-              Разгадайте топ-10 слов на праздничную тему. Каждая находка открывает ступень пирамиды и приносит очки, а <strong>три огонька</strong> помогут не сбиться с пути.
+              Разгадайте топ-10 слов на праздничную тему. Каждая находка открывает ступень пирамиды и приносит очки, а <strong>три жизни</strong> помогут не сбиться с пути.
             </p>
             <div class="hero__actions">
               <button class="btn btn--primary btn--lg" id="randomBtn" type="button">
@@ -201,8 +205,8 @@
                 <dd>3</dd>
               </div>
               <div class="fact">
-                <dt>Подсказка</dt>
-                <dd>1</dd>
+                <dt>Подсказки</dt>
+                <dd>2</dd>
               </div>
               <div class="fact">
                 <dt>Максимум очков</dt>
@@ -316,7 +320,7 @@
                 <span class="rule-card__num">03</span>
                 <span class="rule-card__icon"><svg class="icon icon--heart" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg></span>
               </div>
-              <h3>Берегите три огонька</h3>
+              <h3>Берегите три жизни</h3>
               <p>Три неверных ответа — и игра окончена. Повторные слова и пустой ввод жизни не отнимают, а открытые однажды ступени остаются с вами.</p>
             </article>
             <article class="rule-card">
@@ -324,8 +328,8 @@
                 <span class="rule-card__num">04</span>
                 <span class="rule-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lightbulb"></use></svg></span>
               </div>
-              <h3>Одна подсказка</h3>
-              <p>Один раз можно открыть первую букву любого закрытого слова. Подсказка не уменьшает очки: за разгаданное слово вы получите всё сполна.</p>
+              <h3>Две подсказки</h3>
+              <p>«Первая буква» откроет начало выбранного слова, а «Ассоциация» покажет его описание. Каждую можно использовать один раз — очки за разгаданные слова останутся полными.</p>
             </article>
           </div>
           <p class="rules-note">
@@ -381,8 +385,8 @@
             </div>
 
             <div class="hint-banner" id="hintBanner" hidden>
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lightbulb"></use></svg>
-              <span><strong>Режим подсказки.</strong> Нажмите на любое закрытое слово, чтобы открыть его первую букву.</span>
+              <svg class="icon" aria-hidden="true" focusable="false"><use id="hintBannerIcon" href="#i-lightbulb"></use></svg>
+              <span><strong id="hintBannerTitle"></strong> <span id="hintBannerText"></span></span>
             </div>
 
             <div class="pyramid-stage">
@@ -392,8 +396,20 @@
 
             <div class="board-legend" aria-hidden="true">
               <span class="legend-item"><i class="legend-dot legend-dot--closed"></i> Закрыто</span>
-              <span class="legend-item"><i class="legend-dot legend-dot--hinted"></i> Есть подсказка</span>
+              <span class="legend-item"><i class="legend-dot legend-dot--hinted"></i> Буква открыта</span>
+              <span class="legend-item"><i class="legend-dot legend-dot--associated"></i> Ассоциация</span>
               <span class="legend-item"><i class="legend-dot legend-dot--open"></i> Открыто</span>
+            </div>
+
+            <div class="clue-card" id="clueCard" role="note" aria-label="Подсказка-ассоциация" hidden>
+              <div class="clue-card__head">
+                <span class="clue-card__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chat"></use></svg>
+                </span>
+                <span class="clue-card__label">Ассоциация · слово <b id="clueRank">06</b></span>
+                <span class="clue-card__points" id="cluePoints" aria-hidden="true">+6</span>
+              </div>
+              <p class="clue-card__text" id="clueText"></p>
             </div>
           </section>
 
@@ -436,18 +452,31 @@
             <p class="guess-help" id="guessHelp">Верное слово принесёт очки, равные его месту в пирамиде.</p>
           </form>
 
-          <!-- Подсказка и неверные ответы -->
-          <aside class="side-extra" aria-label="Подсказка и попытки">
-            <button class="hint-btn glass" id="hintBtn" type="button">
-              <span class="hint-btn__icon" aria-hidden="true">
-                <svg class="icon" focusable="false"><use href="#i-lightbulb"></use></svg>
-              </span>
-              <span class="hint-btn__text">
-                <strong id="hintTitle">Подсказка</strong>
-                <small id="hintSub">Открыть первую букву любого слова</small>
-              </span>
-              <span class="hint-btn__badge" id="hintBadge" aria-hidden="true">1</span>
-            </button>
+          <!-- Подсказки и неверные ответы -->
+          <aside class="side-extra" aria-label="Подсказки и попытки">
+            <div class="hints-group" role="group" aria-label="Подсказки — по одной на игру">
+              <button class="hint-btn glass" id="hintLetterBtn" type="button" aria-controls="pyramid">
+                <span class="hint-btn__icon hint-btn__icon--letter" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-lightbulb"></use></svg>
+                </span>
+                <span class="hint-btn__text">
+                  <strong id="hintLetterTitle">Первая буква</strong>
+                  <small id="hintLetterSub">Открыть первую букву любого слова</small>
+                </span>
+                <span class="hint-btn__badge" id="hintLetterBadge" aria-hidden="true">1</span>
+              </button>
+
+              <button class="hint-btn glass" id="hintAssocBtn" type="button" aria-controls="pyramid">
+                <span class="hint-btn__icon hint-btn__icon--assoc" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chat"></use></svg>
+                </span>
+                <span class="hint-btn__text">
+                  <strong id="hintAssocTitle">Ассоциация</strong>
+                  <small id="hintAssocSub">Показать описание выбранного слова</small>
+                </span>
+                <span class="hint-btn__badge" id="hintAssocBadge" aria-hidden="true">1</span>
+              </button>
+            </div>
 
             <div class="attempts-card glass">
               <div class="attempts-head">

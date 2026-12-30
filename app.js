@@ -22,16 +22,16 @@
       accent: '#f4bd6c',
       accentRgb: '244, 189, 108',
       entries: [
-        { word: 'Оливье', aliases: ['салат оливье', 'оливье с колбасой', 'оливье с курицей', 'оливье с горошком', 'салат оливье с колбасой'] },
-        { word: 'Мандарины', aliases: ['мандарин', 'мандаринка', 'мандаринки', 'мандаринов', 'мандаринок'] },
-        { word: 'Сельдь под шубой', aliases: ['салат сельдь под шубой', 'селедка под шубой', 'селедочка под шубой', 'сельдь под шубою', 'шуба', 'салат шуба'] },
-        { word: 'Красная икра', aliases: ['икра', 'икра красная', 'красная икорка', 'бутерброды с икрой', 'бутерброд с икрой', 'бутерброды с красной икрой', 'бутерброд с красной икрой', 'лососевая икра', 'икра лососевая'] },
-        { word: 'Холодец', aliases: ['студень', 'мясной холодец', 'холодец из мяса', 'домашний холодец', 'холодец говяжий', 'холодец куриный'] },
-        { word: 'Шампанское', aliases: ['советское шампанское', 'шампанское советское', 'шампанское брют', 'брют', 'полусладкое шампанское', 'полусухое шампанское'] },
-        { word: 'Мимоза', aliases: ['салат мимоза', 'мимоза салат'] },
-        { word: 'Гусь с яблоками', aliases: ['гусь', 'запеченный гусь', 'гусь запеченный', 'новогодний гусь', 'утка с яблоками', 'запеченная утка с яблоками'] },
-        { word: 'Пельмени', aliases: ['пельмень', 'пельмешки', 'домашние пельмени', 'пельмени со сметаной', 'пельмени с маслом'] },
-        { word: 'Наполеон', aliases: ['торт наполеон', 'наполеон торт', 'наполеон с заварным кремом', 'торт наполеон с заварным кремом'] }
+        { word: 'Оливье', clue: 'Главный праздничный салат с колбасой, горошком, яйцами и майонезом.', aliases: ['салат оливье', 'оливье с колбасой', 'оливье с курицей', 'оливье с горошком', 'салат оливье с колбасой'] },
+        { word: 'Мандарины', clue: 'Сочные оранжевые цитрусы, которые очищают в новогоднюю ночь.', aliases: ['мандарин', 'мандаринка', 'мандаринки', 'мандаринов', 'мандаринок'] },
+        { word: 'Сельдь под шубой', clue: 'Слоёный салат с солёной рыбой, свёклой и майонезом.', aliases: ['салат сельдь под шубой', 'селедка под шубой', 'селедочка под шубой', 'сельдь под шубою', 'шуба', 'салат шуба'] },
+        { word: 'Красная икра', clue: 'Солёный деликатес из лосося, который чаще всего намазывают на бутерброд.', aliases: ['икра', 'икра красная', 'красная икорка', 'бутерброды с икрой', 'бутерброд с икрой', 'бутерброды с красной икрой', 'бутерброд с красной икрой', 'лососевая икра', 'икра лососевая'] },
+        { word: 'Холодец', clue: 'Мясное блюдо, которое застывает на холоде и режется кусками.', aliases: ['студень', 'мясной холодец', 'холодец из мяса', 'домашний холодец', 'холодец говяжий', 'холодец куриный'] },
+        { word: 'Шампанское', clue: 'Игристое вино, которое открывают под бой курантов.', aliases: ['советское шампанское', 'шампанское советское', 'шампанское брют', 'брют', 'полусладкое шампанское', 'полусухое шампанское'] },
+        { word: 'Мимоза', clue: 'Салат с консервированной рыбой и яйцами, названный в честь весеннего цветка.', aliases: ['салат мимоза', 'мимоза салат'] },
+        { word: 'Гусь с яблоками', clue: 'Праздничная птица, запечённая целиком с кисло-сладкими плодами.', aliases: ['гусь', 'запеченный гусь', 'гусь запеченный', 'новогодний гусь', 'утка с яблоками', 'запеченная утка с яблоками'] },
+        { word: 'Пельмени', clue: 'Отварные изделия из теста с мясной начинкой, которые любят со сметаной.', aliases: ['пельмень', 'пельмешки', 'домашние пельмени', 'пельмени со сметаной', 'пельмени с маслом'] },
+        { word: 'Наполеон', clue: 'Слоёный торт с заварным кремом, названный в честь французского полководца.', aliases: ['торт наполеон', 'наполеон торт', 'наполеон с заварным кремом', 'торт наполеон с заварным кремом'] }
       ]
     },
     {
@@ -43,16 +43,16 @@
       accent: '#82dec4',
       accentRgb: '130, 222, 196',
       entries: [
-        { word: 'Ёлка', aliases: ['новогодняя елка', 'елочка', 'новогодняя елочка', 'елка в доме', 'рождественская елка'] },
-        { word: 'Дед Мороз', aliases: ['дедушка мороз', 'дед мороз', 'наш дед мороз', 'российский дед мороз'] },
-        { word: 'Снегурочка', aliases: ['внучка деда мороза', 'снегурка', 'внучка мороза', 'снегурочка деда мороза'] },
-        { word: 'Куранты', aliases: ['кремлевские куранты', 'часы куранты', 'куранты на спасской башне', 'часы на спасской башне', 'новогодние куранты'] },
-        { word: 'Подарки', aliases: ['подарок', 'новогодние подарки', 'новогодний подарок', 'подарки под елкой', 'подарок под елкой', 'презент', 'презенты'] },
-        { word: 'Салют', aliases: ['салюты', 'фейерверк', 'фейерверки', 'новогодний салют', 'праздничный салют', 'запускать салют', 'запуск салюта'] },
-        { word: 'Гирлянда', aliases: ['гирлянды', 'новогодняя гирлянда', 'электрическая гирлянда', 'гирлянда на елке', 'огни на елке', 'огоньки на елке'] },
-        { word: 'Снежинки', aliases: ['снежинка', 'снежинки на окне', 'снежинки на окнах', 'вырезать снежинки', 'вырезание снежинок', 'бумажные снежинки'] },
-        { word: 'Мандарины', aliases: ['мандарин', 'мандаринка', 'мандаринки', 'мандаринов', 'мандаринок'] },
-        { word: 'Хоровод', aliases: ['новогодний хоровод', 'хоровод у елки', 'хоровод вокруг елки', 'водить хоровод', 'детский хоровод'] }
+        { word: 'Ёлка', clue: 'Главное зелёное дерево праздника, которое украшают шарами и звездой.', aliases: ['новогодняя елка', 'елочка', 'новогодняя елочка', 'елка в доме', 'рождественская елка'] },
+        { word: 'Дед Мороз', clue: 'Бородатый волшебник с посохом и мешком сладостей.', aliases: ['дедушка мороз', 'дед мороз', 'наш дед мороз', 'российский дед мороз'] },
+        { word: 'Снегурочка', clue: 'Внучка главного зимнего волшебника в голубой шубе.', aliases: ['внучка деда мороза', 'снегурка', 'внучка мороза', 'снегурочка деда мороза'] },
+        { word: 'Куранты', clue: 'Главные башенные часы страны, чей бой возвещает полночь.', aliases: ['кремлевские куранты', 'часы куранты', 'куранты на спасской башне', 'часы на спасской башне', 'новогодние куранты'] },
+        { word: 'Подарки', clue: 'Коробки с бантами, которые находят под деревом утром.', aliases: ['подарок', 'новогодние подарки', 'новогодний подарок', 'подарки под елкой', 'подарок под елкой', 'презент', 'презенты'] },
+        { word: 'Салют', clue: 'Разноцветные залпы в ночном небе сразу после полуночи.', aliases: ['салюты', 'фейерверк', 'фейерверки', 'новогодний салют', 'праздничный салют', 'запускать салют', 'запуск салюта'] },
+        { word: 'Гирлянда', clue: 'Разноцветные лампочки на проводе, которыми украшают дом и дерево.', aliases: ['гирлянды', 'новогодняя гирлянда', 'электрическая гирлянда', 'гирлянда на елке', 'огни на елке', 'лампочки на елке'] },
+        { word: 'Снежинки', clue: 'Узорные ледяные звёздочки, которые вырезают из бумаги и ловят на ладонь.', aliases: ['снежинка', 'снежинки на окне', 'снежинки на окнах', 'вырезать снежинки', 'вырезание снежинок', 'бумажные снежинки'] },
+        { word: 'Мандарины', clue: 'Оранжевые цитрусы, без которых не обходится праздничный стол.', aliases: ['мандарин', 'мандаринка', 'мандаринки', 'мандаринов', 'мандаринок'] },
+        { word: 'Хоровод', clue: 'Круговой танец вокруг праздничного дерева.', aliases: ['новогодний хоровод', 'хоровод у елки', 'хоровод вокруг елки', 'водить хоровод', 'детский хоровод'] }
       ]
     },
     {
@@ -64,16 +64,16 @@
       accent: '#8bcbff',
       accentRgb: '139, 203, 255',
       entries: [
-        { word: 'Москва', aliases: ['столица россии', 'красная площадь', 'москва кремль'] },
-        { word: 'Санкт-Петербург', aliases: ['санкт петербург', 'петербург', 'питер', 'спб', 'северная столица', 'культурная столица'] },
-        { word: 'Великий Устюг', aliases: ['великий устюг', 'устюг', 'вотчина деда мороза', 'резиденция деда мороза', 'дом деда мороза', 'город деда мороза'] },
-        { word: 'Сочи', aliases: ['сочи', 'красная поляна', 'адлер', 'большой сочи'] },
-        { word: 'Казань', aliases: ['казань', 'столица татарстана', 'казанский кремль'] },
-        { word: 'Мурманск', aliases: ['мурманск', 'мурманская область', 'териберка', 'заполярье', 'кольский полуостров'] },
-        { word: 'Байкал', aliases: ['озеро байкал', 'байкальское озеро', 'ольхон', 'остров ольхон', 'листвянка', 'поселок листвянка'] },
-        { word: 'Алтай', aliases: ['горный алтай', 'республика алтай', 'алтайские горы', 'белуха', 'гора белуха'] },
-        { word: 'Карелия', aliases: ['республика карелия', 'карелия', 'рускеала', 'горный парк рускеала', 'кижи', 'остров кижи', 'сортавала'] },
-        { word: 'Камчатка', aliases: ['полуостров камчатка', 'камчатка', 'петропавловск камчатский', 'долина гейзеров', 'вулканы камчатки'] }
+        { word: 'Москва', clue: 'Главный город страны, где на Спасской башне бьют часы.', aliases: ['столица россии', 'красная площадь', 'москва кремль'] },
+        { word: 'Санкт-Петербург', clue: 'Город на Неве с разводными мостами и белыми ночами.', aliases: ['санкт петербург', 'петербург', 'питер', 'спб', 'северная столица', 'культурная столица'] },
+        { word: 'Великий Устюг', clue: 'Город в Вологодской области, известный как резиденция главного зимнего волшебника.', aliases: ['великий устюг', 'устюг', 'вотчина деда мороза', 'резиденция деда мороза', 'дом деда мороза', 'город деда мороза'] },
+        { word: 'Сочи', clue: 'Курорт на Черноморском побережье, где пальмы соседствуют с горнолыжными склонами.', aliases: ['сочи', 'красная поляна', 'адлер', 'большой сочи'] },
+        { word: 'Казань', clue: 'Город на Волге с белокаменным кремлём и мечетью Кул-Шариф.', aliases: ['казань', 'столица татарстана', 'казанский кремль'] },
+        { word: 'Мурманск', clue: 'Крупнейший город за Полярным кругом, откуда едут смотреть северное сияние.', aliases: ['мурманск', 'мурманская область', 'териберка', 'заполярье', 'кольский полуостров'] },
+        { word: 'Байкал', clue: 'Самое глубокое озеро мира, расположенное в Сибири.', aliases: ['озеро байкал', 'байкальское озеро', 'ольхон', 'остров ольхон', 'листвянка', 'поселок листвянка'] },
+        { word: 'Алтай', clue: 'Горный край Сибири с высочайшей вершиной и бирюзовыми озёрами.', aliases: ['горный алтай', 'республика алтай', 'алтайские горы', 'белуха', 'гора белуха'] },
+        { word: 'Карелия', clue: 'Северный край озёр и лесов, знаменитый мраморным каньоном и деревянными церквями.', aliases: ['республика карелия', 'карелия', 'рускеала', 'горный парк рускеала', 'кижи', 'остров кижи', 'сортавала'] },
+        { word: 'Камчатка', clue: 'Полуостров на Дальнем Востоке, знаменитый вулканами и гейзерами.', aliases: ['полуостров камчатка', 'камчатка', 'петропавловск камчатский', 'долина гейзеров', 'вулканы камчатки'] }
       ]
     },
     {
@@ -85,16 +85,16 @@
       accent: '#c6a6ff',
       accentRgb: '198, 166, 255',
       entries: [
-        { word: 'Ирония судьбы', aliases: ['ирония судьбы или с легким паром', 'ирония судьбы или с легким паром или добро пожаловать', 'с легким паром', 'ирония судьбы с легким паром'] },
-        { word: 'Один дома', aliases: ['один дома 1', 'один дома 2', 'один дома 3', 'один дома один', 'один дома два', 'один дома три'] },
-        { word: 'Карнавальная ночь', aliases: ['карнавальная ночь фильм', 'новогодняя карнавальная ночь'] },
-        { word: 'Ёлки', aliases: ['елки 1', 'елки 2', 'елки 3', 'елки 4', 'елки 5', 'елки 6', 'елки 7', 'елки 8', 'елки 1914', 'елки последние', 'новогодние елки'] },
-        { word: 'Чародеи', aliases: ['чародеи фильм', 'новогодние чародеи'] },
-        { word: 'Полярный экспресс', aliases: ['полярный экспресс фильм', 'the polar express'] },
-        { word: 'Реальная любовь', aliases: ['love actually', 'лав фактически', 'реальная любовь фильм'] },
-        { word: 'Гринч', aliases: ['гринч похититель рождества', 'как гринч украл рождество', 'гринч похититель нового года', 'как гринч украл новый год', 'гринч фильм'] },
-        { word: 'Двенадцать месяцев', aliases: ['12 месяцев', 'двенадцать месяцев сказка', 'сказка двенадцать месяцев', 'двенадцать месяцев фильм', '12 месяцев сказка'] },
-        { word: 'Зима в Простоквашино', aliases: ['зима в простоквашино', 'простоквашино', 'зима в простоквашино мультфильм', 'новогодний выпуск простоквашино'] }
+        { word: 'Ирония судьбы', clue: 'Комедия, где герой из-за друзей оказывается в чужом городе в квартире чужой невесты.', aliases: ['ирония судьбы или с легким паром', 'ирония судьбы или с легким паром или добро пожаловать', 'с легким паром', 'ирония судьбы с легким паром'] },
+        { word: 'Один дома', clue: 'Комедия о мальчике, которого родители забыли дома на Рождество.', aliases: ['один дома 1', 'один дома 2', 'один дома 3', 'один дома один', 'один дома два', 'один дома три'] },
+        { word: 'Карнавальная ночь', clue: 'Первый фильм Эльдара Рязанова — музыкальная комедия о подготовке праздничного концерта.', aliases: ['карнавальная ночь фильм', 'новогодняя карнавальная ночь'] },
+        { word: 'Ёлки', clue: 'Серия новогодних комедий о том, как судьбы людей переплетаются в разных городах.', aliases: ['елки 1', 'елки 2', 'елки 3', 'елки 4', 'елки 5', 'елки 6', 'елки 7', 'елки 8', 'елки 1914', 'елки последние', 'новогодние елки'] },
+        { word: 'Чародеи', clue: 'Советский фильм по мотивам братьев Стругацких о школе волшебников.', aliases: ['чародеи фильм', 'новогодние чародеи'] },
+        { word: 'Полярный экспресс', clue: 'Анимационный фильм о мальчике, который в канун Рождества едет на поезде к Северному полюсу.', aliases: ['полярный экспресс фильм', 'the polar express'] },
+        { word: 'Реальная любовь', clue: 'Британская романтическая комедия из нескольких новелл, действие которых происходит перед Рождеством.', aliases: ['love actually', 'лав фактически', 'реальная любовь фильм'] },
+        { word: 'Гринч', clue: 'Зелёный ворчун, который решил украсть Рождество у жителей Ктотограда.', aliases: ['гринч похититель рождества', 'как гринч украл рождество', 'гринч похититель нового года', 'как гринч украл новый год', 'гринч фильм'] },
+        { word: 'Двенадцать месяцев', clue: 'Сказка о девочке, которую мачеха отправила зимой в лес за подснежниками.', aliases: ['12 месяцев', 'двенадцать месяцев сказка', 'сказка двенадцать месяцев', 'двенадцать месяцев фильм', '12 месяцев сказка'] },
+        { word: 'Зима в Простоквашино', clue: 'Мультфильм, где кот и пёс встречают праздник в деревне, пока родители в городе.', aliases: ['зима в простоквашино', 'простоквашино', 'зима в простоквашино мультфильм', 'новогодний выпуск простоквашино'] }
       ]
     },
     {
@@ -106,16 +106,16 @@
       accent: '#ffa38f',
       accentRgb: '255, 163, 143',
       entries: [
-        { word: 'Санки', aliases: ['сани', 'кататься на санках', 'катание на санках', 'санки с горки', 'кататься на санях', 'катание на санях', 'детские санки'] },
-        { word: 'Снежки', aliases: ['снежок', 'игра в снежки', 'играть в снежки', 'кидаться снежками', 'бросаться снежками', 'снежки играть'] },
-        { word: 'Лыжи', aliases: ['кататься на лыжах', 'катание на лыжах', 'беговые лыжи', 'горные лыжи', 'лыжная прогулка', 'лыжня', 'встать на лыжи'] },
-        { word: 'Коньки', aliases: ['кататься на коньках', 'катание на коньках', 'беговые коньки', 'фигурные коньки', 'хоккейные коньки', 'ледовые коньки'] },
-        { word: 'Снеговик', aliases: ['лепить снеговика', 'слепить снеговика', 'снежная баба', 'снеговики', 'слепить снежную бабу', 'лепить снежную бабу'] },
-        { word: 'Сноуборд', aliases: ['кататься на сноуборде', 'катание на сноуборде', 'сноубординг', 'борд', 'доска для сноуборда'] },
-        { word: 'Горка', aliases: ['ледяная горка', 'снежная горка', 'катание с горки', 'кататься с горки', 'с горки', 'катание на горке', 'горки'] },
-        { word: 'Снежная крепость', aliases: ['крепость из снега', 'строить снежную крепость', 'построить снежную крепость', 'строить крепость из снега', 'снежный замок'] },
-        { word: 'Хоккей', aliases: ['играть в хоккей', 'хоккей на льду', 'дворовый хоккей', 'хоккей с шайбой', 'хоккей с мячом', 'ледовый хоккей'] },
-        { word: 'Прорубь', aliases: ['купание в проруби', 'купаться в проруби', 'окунуться в прорубь', 'окунание в прорубь', 'моржевание', 'крещенские купания', 'зимнее купание', 'иордань', 'прорубь во льду'] }
+        { word: 'Санки', clue: 'Зимний транспорт с полозьями, на котором съезжают с горы.', aliases: ['сани', 'кататься на санках', 'катание на санках', 'санки с горки', 'кататься на санях', 'катание на санях', 'детские санки'] },
+        { word: 'Снежки', clue: 'Зимняя забава, в которой лепят снаряды и бросаются ими друг в друга.', aliases: ['снежок', 'игра в снежки', 'играть в снежки', 'кидаться снежками', 'бросаться снежками', 'снежки играть'] },
+        { word: 'Лыжи', clue: 'Длинные полозья, которые крепят к ботинкам для прогулок по снегу.', aliases: ['кататься на лыжах', 'катание на лыжах', 'беговые лыжи', 'горные лыжи', 'лыжная прогулка', 'лыжня', 'встать на лыжи'] },
+        { word: 'Коньки', clue: 'Обувь с лезвиями для катания по льду.', aliases: ['кататься на коньках', 'катание на коньках', 'беговые коньки', 'фигурные коньки', 'хоккейные коньки', 'ледовые коньки'] },
+        { word: 'Снеговик', clue: 'Фигура из трёх снежных шаров с морковкой вместо носа.', aliases: ['лепить снеговика', 'слепить снеговика', 'снежная баба', 'снеговики', 'слепить снежную бабу', 'лепить снежную бабу'] },
+        { word: 'Сноуборд', clue: 'Одна широкая доска для спуска с заснеженного склона.', aliases: ['кататься на сноуборде', 'катание на сноуборде', 'сноубординг', 'борд', 'доска для сноуборда'] },
+        { word: 'Горка', clue: 'Ледяное или снежное сооружение, с которого катаются вниз.', aliases: ['ледяная горка', 'снежная горка', 'катание с горки', 'кататься с горки', 'с горки', 'катание на горке', 'горки'] },
+        { word: 'Снежная крепость', clue: 'Построенное из снега укрытие для зимних боёв.', aliases: ['крепость из снега', 'строить снежную крепость', 'построить снежную крепость', 'строить крепость из снега', 'снежный замок'] },
+        { word: 'Хоккей', clue: 'Командная игра на льду с шайбой и клюшками.', aliases: ['играть в хоккей', 'хоккей на льду', 'дворовый хоккей', 'хоккей с шайбой', 'хоккей с мячом', 'ледовый хоккей'] },
+        { word: 'Прорубь', clue: 'Отверстие во льду, в которое окунаются на Крещение.', aliases: ['купание в проруби', 'купаться в проруби', 'окунуться в прорубь', 'окунание в прорубь', 'моржевание', 'крещенские купания', 'зимнее купание', 'иордань', 'прорубь во льду'] }
       ]
     },
     {
@@ -127,16 +127,16 @@
       accent: '#ff9cc4',
       accentRgb: '255, 156, 196',
       entries: [
-        { word: 'В лесу родилась ёлочка', aliases: ['в лесу родилась елочка', 'елочка', 'в лесу родилась елочка в лесу она росла', 'песня в лесу родилась елочка', 'елочка в лесу родилась'] },
-        { word: 'Jingle Bells', aliases: ['джингл беллс', 'джингл бенс', 'джингл белс', 'джингл белз', 'джингл бэллс', 'джингл бэлс', 'колокольчики звенят'] },
-        { word: 'Маленькой ёлочке холодно зимой', aliases: ['маленькой елочке холодно зимой', 'маленькой елочке', 'елочке холодно зимой', 'холодно зимой', 'маленькой елочке холодно', 'маленькой елочке зимой холодно', 'песня маленькой елочке'] },
-        { word: 'Happy New Year', aliases: ['хаппи нью йир', 'хаппи нью ер', 'хаппи нью йеар', 'хаппи нью еар', 'хаппи нью ир', 'абба', 'abba', 'happy new year abba'] },
-        { word: 'Пять минут', aliases: ['5 минут', 'песня пять минут', 'пять минут песня', 'пять минут карнавальная ночь', 'пять минут из карнавальной ночи'] },
-        { word: 'Три белых коня', aliases: ['3 белых коня', 'три коня', '3 коня', 'три белых коня из чародеев'] },
-        { word: 'Расскажи, Снегурочка', aliases: ['расскажи снегурочка', 'расскажи снегурочка где была', 'расскажи снегурочка где была ну ка милая', 'расскажи снегурочка песня', 'песня расскажи снегурочка'] },
-        { word: 'Новогодние игрушки', aliases: ['новогодние игрушки свечи и хлопушки', 'песня новогодние игрушки', 'новогодние игрушки песня'] },
-        { word: 'Last Christmas', aliases: ['ласт кристмас', 'ласт кристмасс', 'ласт крисмас', 'ласт рождество', 'последнее рождество', 'wham', 'уэм'] },
-        { word: 'Снег кружится', aliases: ['снег кружится летает летает', 'снег кружится летает', 'снег кружится летает летает песня', 'песня снег кружится'] }
+        { word: 'В лесу родилась ёлочка', clue: 'Песня о дереве, которое «зимой и летом стройное, зелёное».', aliases: ['в лесу родилась елочка', 'елочка', 'в лесу родилась елочка в лесу она росла', 'песня в лесу родилась елочка', 'елочка в лесу родилась'] },
+        { word: 'Jingle Bells', clue: 'Англоязычная песенка о колокольчиках и санях, без которой не обходится Рождество.', aliases: ['джингл беллс', 'джингл бенс', 'джингл белс', 'джингл белз', 'джингл бэллс', 'джингл бэлс', 'колокольчики звенят'] },
+        { word: 'Маленькой ёлочке холодно зимой', clue: 'Детская песенка о деревце, которому морозно в лесу.', aliases: ['маленькой елочке холодно зимой', 'маленькой елочке', 'елочке холодно зимой', 'холодно зимой', 'маленькой елочке холодно', 'маленькой елочке зимой холодно', 'песня маленькой елочке'] },
+        { word: 'Happy New Year', clue: 'Хит шведской группы с пожеланиями счастья в новом году.', aliases: ['хаппи нью йир', 'хаппи нью ер', 'хаппи нью йеар', 'хаппи нью еар', 'хаппи нью ир', 'абба', 'abba', 'happy new year abba'] },
+        { word: 'Пять минут', clue: 'Песня из «Карнавальной ночи» о коротком времени до боя часов.', aliases: ['5 минут', 'песня пять минут', 'пять минут песня', 'пять минут карнавальная ночь', 'пять минут из карнавальной ночи'] },
+        { word: 'Три белых коня', clue: 'Песня из «Чародеев» о тройке лошадей, которую сравнивают с декабрьскими ночами.', aliases: ['3 белых коня', 'три коня', '3 коня', 'три белых коня из чародеев'] },
+        { word: 'Расскажи, Снегурочка', clue: 'Песенка из «Ну, погоди!» с вопросами к внучке Деда Мороза о её пути.', aliases: ['расскажи снегурочка', 'расскажи снегурочка где была', 'расскажи снегурочка где была ну ка милая', 'расскажи снегурочка песня', 'песня расскажи снегурочка'] },
+        { word: 'Новогодние игрушки', clue: 'Песня о праздничных украшениях, свечах и хлопушках, которые достают раз в год.', aliases: ['новогодние игрушки свечи и хлопушки', 'песня новогодние игрушки', 'новогодние игрушки песня'] },
+        { word: 'Last Christmas', clue: 'Праздничный хит 1980-х о том, что в прошлом году сердце подарили не тому человеку.', aliases: ['ласт кристмас', 'ласт кристмасс', 'ласт крисмас', 'ласт рождество', 'последнее рождество', 'wham', 'уэм'] },
+        { word: 'Снег кружится', clue: 'Зимняя песня о белых хлопьях, которые летают и тают, а герой вспоминает прошлое.', aliases: ['снег кружится летает летает', 'снег кружится летает', 'снег кружится летает летает песня', 'песня снег кружится'] }
       ]
     }
   ];
@@ -396,17 +396,19 @@
     [
       'brandBtn', 'soundBtn', 'rulesBtn', 'randomBtn', 'screenMenu', 'screenGame',
       'menuProgress', 'topicsGrid', 'menuBtn', 'gameIcon', 'gameKicker', 'gameTitle',
-      'timer', 'openedCount', 'progressBar', 'progressPercent', 'hintBanner', 'pyramid',
-      'scoreValue', 'scoreBar', 'hearts', 'livesNote', 'guessForm', 'guessInput',
-      'answerBtn', 'guessHelp', 'hintBtn', 'hintTitle', 'hintSub', 'hintBadge',
+      'timer', 'openedCount', 'progressBar', 'progressPercent', 'hintBanner',
+      'hintBannerIcon', 'hintBannerTitle', 'hintBannerText', 'pyramid', 'clueCard',
+      'clueRank', 'cluePoints', 'clueText', 'scoreValue', 'scoreBar', 'hearts',
+      'livesNote', 'guessForm', 'guessInput', 'answerBtn', 'guessHelp',
+      'hintLetterBtn', 'hintLetterTitle', 'hintLetterSub', 'hintLetterBadge',
+      'hintAssocBtn', 'hintAssocTitle', 'hintAssocSub', 'hintAssocBadge',
       'wrongCount', 'attempts', 'modal', 'modalBackdrop', 'modalDialog', 'modalClose',
       'modalContent', 'toasts', 'liveRegion', 'themes'
     ].forEach((id) => {
       els[id] = document.getElementById(id);
     });
     els.attemptsCard = $('.attempts-card');
-    els.hintUse = $('#gameIcon use');
-    els.hintBtnUse = $('#hintBtn use');
+    els.gameIconUse = $('#gameIcon use');
   }
 
   /* ========================================================================
@@ -948,8 +950,8 @@
           <li>
             <span class="rules-list__num" aria-hidden="true">4</span>
             <div>
-              <strong>Используйте подсказку</strong>
-              <p>Одна подсказка открывает первую букву выбранного закрытого слова. Нажмите «Подсказка», затем выберите ступень на пирамиде. Очки за разгаданное слово сохранятся в полном объёме.</p>
+              <strong>Используйте две подсказки</strong>
+              <p>«Первая буква» открывает начало выбранного слова, «Ассоциация» показывает его описание. Нажмите нужную кнопку, затем выберите ступень на пирамиде. Каждая подсказка доступна один раз и не уменьшает очки, но влияет на число звёзд.</p>
             </div>
           </li>
         </ol>
@@ -989,7 +991,7 @@
       const starIcons = [0, 1, 2].map((index) => (
         `<svg class="icon ${index < stars ? 'is-earned' : ''}" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>`
       )).join('');
-      const hintText = state.hintUsed ? 'Использована' : 'Не нужна';
+      const hintsUsed = Number(state.letterHintUsed) + Number(state.associationHintUsed);
       const html = `
         <div class="result result--win">
           <div class="result__emblem" aria-hidden="true">
@@ -1007,7 +1009,7 @@
           <div class="result-stats">
             <div class="result-stat"><span>Время</span><strong>${elapsedLabel}</strong></div>
             <div class="result-stat"><span>Ошибки</span><strong>${state.mistakes} из ${MAX_LIVES}</strong></div>
-            <div class="result-stat"><span>Подсказка</span><strong>${hintText}</strong></div>
+            <div class="result-stat"><span>Подсказки</span><strong>${hintsUsed} из 2</strong></div>
           </div>
           <div class="modal-actions">
             <button class="btn btn--primary" type="button" data-action="replay" data-autofocus>
@@ -1036,7 +1038,7 @@
           </div>
           <p class="eyebrow eyebrow--center">Попытки закончились</p>
           <h2 class="result__title" id="modalTitle">Пирамида осталась <em>загадкой</em></h2>
-          <p class="result__text">Три огонька погасли, но это не беда: в следующий раз слова найдутся быстрее. Загляните в список — и попробуйте снова!</p>
+          <p class="result__text">Три жизни закончились, но это не беда: в следующий раз слова найдутся быстрее. Загляните в список — и попробуйте снова!</p>
           <div class="result-total">
             <strong>${state.score}</strong>
             <span>${plural(state.score, ['очко', 'очка', 'очков'])} из ${MAX_SCORE}</span>
@@ -1078,7 +1080,7 @@
       if (state.timerId) window.clearInterval(state.timerId);
       state.timerId = null;
       state.finished = true;
-      state.hintMode = false;
+      state.hintMode = null;
     }
     gameToken += 1;
   }
@@ -1092,16 +1094,20 @@
         index,
         rank: index + 1,
         word: entry.word,
+        clue: entry.clue || '',
         aliases: entry.aliases || [],
         opened: false,
-        hinted: false
+        letterHinted: false,
+        associationHinted: false
       })),
       lives: MAX_LIVES,
       mistakes: 0,
       score: 0,
       openedCount: 0,
-      hintUsed: false,
-      hintMode: false,
+      letterHintUsed: false,
+      associationHintUsed: false,
+      hintMode: null,
+      associatedIndex: null,
       wrongSet: new Set(),
       wrongList: [],
       finished: false,
@@ -1243,7 +1249,7 @@
 
     els.screenGame.style.setProperty('--accent', topic.accent);
     els.screenGame.style.setProperty('--accent-rgb', topic.accentRgb);
-    els.hintUse.setAttribute('href', `#i-${topic.icon}`);
+    els.gameIconUse.setAttribute('href', `#i-${topic.icon}`);
     els.gameKicker.textContent = topic.kicker;
     els.gameTitle.textContent = topic.title;
     els.timer.textContent = '00:00';
@@ -1263,12 +1269,14 @@
 
     els.hintBanner.hidden = true;
     els.pyramid.classList.remove('is-hinting');
-    els.hintBtn.classList.remove('is-active', 'is-used');
+    els.pyramid.removeAttribute('data-hint-mode');
+    els.clueCard.hidden = true;
 
     showScreen('game');
     scrollToInstant(0);
 
     renderBoard();
+    renderClueCard();
     updateScoreDisplay(null, false);
     updateHeartsDisplay(-1, false);
     updateBoardProgress(false);
@@ -1293,6 +1301,7 @@
       `<div class="pyr-row pyr-row--${rowIndex + 1}">${indices.map((index) => cellMarkup(state.answers[index])).join('')}</div>`
     )).join('');
     els.pyramid.classList.remove('is-hinting');
+    els.pyramid.removeAttribute('data-hint-mode');
   }
 
   function maskWord(word) {
@@ -1311,27 +1320,39 @@
       return `Место ${answer.rank}: ${answer.word}. Слово открыто.`;
     }
     const cost = pointsLabel(answer.rank);
-    if (answer.hinted) {
-      return `Место ${answer.rank}, слово не открыто. Подсказка: начинается на «${getFirstLetter(answer.word)}». Стоимость: ${cost}.`;
+    const parts = [`Место ${answer.rank}, слово не открыто.`];
+    if (answer.letterHinted) {
+      parts.push(`Первая буква: «${getFirstLetter(answer.word)}».`);
     }
-    return `Место ${answer.rank}, слово не открыто. Стоимость: ${cost}.`;
+    if (answer.associationHinted) {
+      parts.push(`Подсказка-ассоциация: ${answer.clue}`);
+    }
+    parts.push(`Стоимость: ${cost}.`);
+    return parts.join(' ');
   }
 
   function cellMarkup(answer) {
     const classes = ['pyr-cell'];
-    if (answer.opened) classes.push('is-open');
-    else if (answer.hinted) classes.push('is-hinted');
+    if (answer.opened) {
+      classes.push('is-open');
+    } else {
+      if (answer.letterHinted) classes.push('is-hinted');
+      if (answer.associationHinted) classes.push('is-associated');
+    }
 
     let content = '';
     if (answer.opened) {
       const sizeClass = wordSizeClass(answer.word);
       content = `<span class="cell__word${sizeClass ? ` ${sizeClass}` : ''}">${escapeHtml(wordForDisplay(answer.word))}</span>`;
-    } else if (answer.hinted) {
+    } else if (answer.letterHinted) {
       content = `<span class="cell__word cell__word--masked">${maskWord(answer.word)}</span>`;
+    } else if (answer.associationHinted) {
+      content = '<span class="cell__icon cell__assoc-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-chat"></use></svg></span>';
     } else {
       content = `
         <span class="cell__icon cell__idle" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-snowflake"></use></svg></span>
-        <span class="cell__icon cell__hint-ico" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-lightbulb"></use></svg></span>`;
+        <span class="cell__icon cell__hint-ico cell__hint-ico--letter" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-lightbulb"></use></svg></span>
+        <span class="cell__icon cell__hint-ico cell__hint-ico--assoc" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-chat"></use></svg></span>`;
     }
 
     return `
@@ -1351,15 +1372,22 @@
 
   function syncCellInteractivity() {
     if (!state) return;
-    const hinting = Boolean(state.hintMode && !state.hintUsed && !state.finished);
+    const hinting = Boolean(state.hintMode && !state.finished);
     els.pyramid.classList.toggle('is-hinting', hinting);
+    if (hinting) els.pyramid.dataset.hintMode = state.hintMode;
+    else els.pyramid.removeAttribute('data-hint-mode');
 
     $$('.pyr-cell', els.pyramid).forEach((cell) => {
       const answer = state.answers[Number(cell.dataset.index)];
       if (!answer) return;
       const canHint = hinting && !answer.opened;
       cell.disabled = !canHint;
-      const label = cellAria(answer) + (canHint ? ' Нажмите, чтобы открыть первую букву.' : '');
+      let label = cellAria(answer);
+      if (canHint) {
+        label += state.hintMode === 'association'
+          ? ' Нажмите, чтобы увидеть ассоциацию.'
+          : ' Нажмите, чтобы открыть первую букву.';
+      }
       cell.setAttribute('aria-label', label);
     });
   }
@@ -1551,6 +1579,7 @@
     syncCellInteractivity();
     updateScoreDisplay(previousScore, true);
     updateBoardProgress(true);
+    renderClueCard();
     burstFromCell(rect, answer.rank);
     return true;
   }
@@ -1582,14 +1611,15 @@
         return;
       }
 
-      const wasHinted = answer.hinted;
+      const hadLetterHint = answer.letterHinted;
+      const hadAssociationHint = answer.associationHinted;
       openCell(match.index);
       els.guessInput.value = '';
 
       const title = `Верно! «${answer.word}» — ${answer.rank} место`;
       let details = `+${pointsLabel(answer.rank)} · открыто ${state.openedCount} из ${TOTAL_WORDS} слов`;
       if (match.distance > 0) details += ' · небольшая опечатка прощена';
-      if (wasHinted) details += ' · подсказка сработала';
+      if (hadLetterHint || hadAssociationHint) details += ' · подсказка сработала';
       showToast('success', title, details, 3200);
       announce(`${title}. ${details}.`);
       playSound('correct', answer.rank);
@@ -1635,36 +1665,93 @@
     }
   }
 
+  function renderClueCard() {
+    if (!state || state.associatedIndex === null || state.associatedIndex === undefined) {
+      els.clueCard.hidden = true;
+      return;
+    }
+    const answer = state.answers[state.associatedIndex];
+    if (!answer || answer.opened) {
+      els.clueCard.hidden = true;
+      return;
+    }
+    els.clueCard.hidden = false;
+    els.clueRank.textContent = String(answer.rank).padStart(2, '0');
+    els.cluePoints.textContent = `+${answer.rank}`;
+    els.clueText.textContent = answer.clue;
+  }
+
+  function useCheckBadge(badge) {
+    badge.innerHTML = '<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>';
+  }
+
   function updateHintUI() {
     if (!state) return;
     const hasClosed = state.answers.some((answer) => !answer.opened);
-    els.hintBtn.classList.toggle('is-used', state.hintUsed);
-    els.hintBtn.classList.toggle('is-active', state.hintMode && !state.hintUsed && !state.finished);
-    els.hintBtn.disabled = state.finished || state.hintUsed || !hasClosed;
+    const activeMode = !state.finished && state.hintMode ? state.hintMode : null;
 
-    if (state.hintUsed) {
-      els.hintTitle.textContent = 'Подсказка использована';
-      els.hintSub.textContent = 'Первая буква уже открыта';
-      els.hintBadge.innerHTML = '<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>';
-    } else if (state.hintMode && !state.finished) {
-      els.hintTitle.textContent = 'Отменить подсказку';
-      els.hintSub.textContent = 'Выберите слово на пирамиде';
-      els.hintBadge.textContent = '1';
+    // Подсказка «Первая буква»
+    els.hintLetterBtn.classList.toggle('is-used', state.letterHintUsed);
+    els.hintLetterBtn.classList.toggle('is-active', activeMode === 'letter');
+    els.hintLetterBtn.disabled = state.finished || state.letterHintUsed || !hasClosed;
+    if (state.letterHintUsed) {
+      els.hintLetterTitle.textContent = 'Первая буква открыта';
+      els.hintLetterSub.textContent = 'Подсказка использована';
+      useCheckBadge(els.hintLetterBadge);
+    } else if (activeMode === 'letter') {
+      els.hintLetterTitle.textContent = 'Отменить подсказку';
+      els.hintLetterSub.textContent = 'Выберите слово на пирамиде';
+      els.hintLetterBadge.textContent = '1';
     } else {
-      els.hintTitle.textContent = 'Подсказка';
-      els.hintSub.textContent = 'Открыть первую букву любого слова';
-      els.hintBadge.textContent = '1';
+      els.hintLetterTitle.textContent = 'Первая буква';
+      els.hintLetterSub.textContent = 'Открыть первую букву любого слова';
+      els.hintLetterBadge.textContent = '1';
+    }
+
+    // Подсказка «Ассоциация»
+    els.hintAssocBtn.classList.toggle('is-used', state.associationHintUsed);
+    els.hintAssocBtn.classList.toggle('is-active', activeMode === 'association');
+    els.hintAssocBtn.disabled = state.finished || state.associationHintUsed || !hasClosed;
+    if (state.associationHintUsed) {
+      els.hintAssocTitle.textContent = 'Ассоциация открыта';
+      els.hintAssocSub.textContent = 'Подсказка использована';
+      useCheckBadge(els.hintAssocBadge);
+    } else if (activeMode === 'association') {
+      els.hintAssocTitle.textContent = 'Отменить подсказку';
+      els.hintAssocSub.textContent = 'Выберите слово на пирамиде';
+      els.hintAssocBadge.textContent = '1';
+    } else {
+      els.hintAssocTitle.textContent = 'Ассоциация';
+      els.hintAssocSub.textContent = 'Показать описание выбранного слова';
+      els.hintAssocBadge.textContent = '1';
     }
   }
 
-  function showHintBanner(show) {
-    els.hintBanner.hidden = !show;
+  function updateHintBanner() {
+    const mode = state && !state.finished ? state.hintMode : null;
+    if (!mode) {
+      els.hintBanner.hidden = true;
+      return;
+    }
+    if (mode === 'letter') {
+      els.hintBannerTitle.textContent = 'Режим «Первая буква».';
+      els.hintBannerText.textContent = 'Нажмите на любое закрытое слово, чтобы открыть его первую букву.';
+      els.hintBannerIcon.setAttribute('href', '#i-lightbulb');
+    } else {
+      els.hintBannerTitle.textContent = 'Режим «Ассоциация».';
+      els.hintBannerText.textContent = 'Нажмите на любое закрытое слово, чтобы увидеть его описание.';
+      els.hintBannerIcon.setAttribute('href', '#i-chat');
+    }
+    els.hintBanner.hidden = false;
   }
 
-  function handleHintClick() {
-    if (!state || state.finished || state.hintUsed) return;
+  function handleHintClick(type) {
+    if (!state || state.finished) return;
+    if (type !== 'letter' && type !== 'association') return;
+    const isUsed = type === 'letter' ? state.letterHintUsed : state.associationHintUsed;
+    if (isUsed) return;
 
-    if (state.hintMode) {
+    if (state.hintMode === type) {
       cancelHintMode();
       return;
     }
@@ -1673,16 +1760,17 @@
     if (!closed.length) return;
 
     if (closed.length === 1) {
-      applyHint(closed[0].index);
+      applyHint(type, closed[0].index);
       return;
     }
 
-    state.hintMode = true;
+    state.hintMode = type;
     syncCellInteractivity();
     updateHintUI();
-    showHintBanner(true);
+    updateHintBanner();
     playSound('tap');
-    announce('Режим подсказки. Выберите закрытое слово на пирамиде.');
+    const label = type === 'letter' ? '«Первая буква»' : '«Ассоциация»';
+    announce(`Режим подсказки ${label}. Выберите закрытое слово на пирамиде.`);
 
     const firstCell = $('.pyr-cell:not(.is-open):not(:disabled)', els.pyramid);
     if (firstCell) firstCell.focus({ preventScroll: true });
@@ -1690,49 +1778,67 @@
 
   function cancelHintMode({ restoreFocus = true } = {}) {
     if (!state || !state.hintMode) return;
-    state.hintMode = false;
+    state.hintMode = null;
     syncCellInteractivity();
     updateHintUI();
-    showHintBanner(false);
+    updateHintBanner();
     announce('Подсказка отменена.');
     if (restoreFocus && !els.guessInput.disabled) {
       els.guessInput.focus({ preventScroll: true });
     }
   }
 
-  function applyHint(index) {
-    if (!state || state.finished || state.hintUsed) return;
+  function applyHint(type, index) {
+    if (!state || state.finished) return;
+    if (type !== 'letter' && type !== 'association') return;
+    const isUsed = type === 'letter' ? state.letterHintUsed : state.associationHintUsed;
+    if (isUsed) return;
+
     const answer = state.answers[index];
     if (!answer || answer.opened) return;
 
-    state.hintUsed = true;
-    state.hintMode = false;
-    answer.hinted = true;
+    state.hintMode = null;
+    if (type === 'letter') {
+      state.letterHintUsed = true;
+      answer.letterHinted = true;
+    } else {
+      state.associationHintUsed = true;
+      answer.associationHinted = true;
+      state.associatedIndex = index;
+    }
 
     const oldCell = $(`.pyr-cell[data-index="${index}"]`, els.pyramid);
     const rect = oldCell ? oldCell.getBoundingClientRect() : null;
     if (oldCell) oldCell.outerHTML = cellMarkup(answer);
 
-    els.pyramid.classList.remove('is-hinting');
     syncCellInteractivity();
-    showHintBanner(false);
     updateHintUI();
+    updateHintBanner();
+    renderClueCard();
 
     if (rect) {
       const topic = getTopic(state.topicId);
       FX.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, {
         count: 14,
         power: 0.65,
-        colors: ['#ffe3a6', '#7be0c3', '#fff7e6', `rgb(${topic.accentRgb})`]
+        colors: type === 'letter'
+          ? ['#ffe3a6', '#7be0c3', '#fff7e6', `rgb(${topic.accentRgb})`]
+          : ['#ffe3a6', '#fff7e6', `rgb(${topic.accentRgb})`]
       });
     }
 
     playSound('hint');
-    const firstLetter = getFirstLetter(answer.word);
-    showToast('hint', 'Подсказка использована', `Слово на ${answer.rank} месте начинается на «${firstLetter}». Очки за него сохраняются в полном объёме.`, 4200);
-    announce(`Подсказка использована. Слово на ${answer.rank} месте начинается на ${firstLetter}.`);
+    if (type === 'letter') {
+      const firstLetter = getFirstLetter(answer.word);
+      showToast('hint', 'Первая буква открыта', `Слово на ${answer.rank} месте начинается на «${firstLetter}». Очки за него сохраняются в полном объёме.`, 4200);
+      announce(`Подсказка «Первая буква». Слово на ${answer.rank} месте начинается на ${firstLetter}.`);
+    } else {
+      const rankLabel = String(answer.rank).padStart(2, '0');
+      showToast('hint', `Ассоциация · слово №${rankLabel}`, answer.clue, 6000);
+      announce(`Подсказка «Ассоциация». Слово на ${answer.rank} месте: ${answer.clue}`);
+    }
 
-    if (!els.guessInput.disabled) {
+    if (!els.guessInput.disabled && window.matchMedia('(pointer: fine)').matches) {
       els.guessInput.focus({ preventScroll: true });
     }
   }
@@ -1741,7 +1847,8 @@
     let stars = 3;
     if (state.mistakes >= 1) stars -= 1;
     if (state.mistakes >= 2) stars -= 1;
-    if (state.hintUsed) stars -= 1;
+    const hintsUsed = Number(state.letterHintUsed) + Number(state.associationHintUsed);
+    if (hintsUsed > 0) stars -= hintsUsed;
     return Math.max(1, stars);
   }
 
@@ -1750,7 +1857,7 @@
 
     state.finished = true;
     state.win = Boolean(win);
-    state.hintMode = false;
+    state.hintMode = null;
     state.endTime = Date.now();
     if (state.timerId) {
       window.clearInterval(state.timerId);
@@ -1758,13 +1865,11 @@
     }
     updateTimerDisplay();
 
-    els.hintBanner.hidden = true;
-    els.pyramid.classList.remove('is-hinting');
     els.guessInput.disabled = true;
     els.answerBtn.disabled = true;
-    els.hintBtn.disabled = true;
-    els.hintBtn.classList.remove('is-active');
     syncCellInteractivity();
+    updateHintUI();
+    updateHintBanner();
 
     const token = state.token;
     const elapsedMs = Math.max(0, state.endTime - state.startedAt);
@@ -1862,11 +1967,12 @@
       const cell = event.target.closest('.pyr-cell');
       if (!cell || cell.disabled) return;
       if (!state || !state.hintMode || state.finished) return;
-      applyHint(Number(cell.dataset.index));
+      applyHint(state.hintMode, Number(cell.dataset.index));
     });
 
-    // Подсказка
-    els.hintBtn.addEventListener('click', handleHintClick);
+    // Подсказки
+    els.hintLetterBtn.addEventListener('click', () => handleHintClick('letter'));
+    els.hintAssocBtn.addEventListener('click', () => handleHintClick('association'));
 
     // Модальные окна
     els.modalClose.addEventListener('click', () => closeModal());
