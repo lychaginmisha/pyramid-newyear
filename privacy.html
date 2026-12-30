@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#071426">
+  <title>Политика конфиденциальности — Пирамида</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .privacy-main {
+      margin: clamp(10px, 3vw, 28px) auto 48px;
+      width: min(100%, 860px);
+      padding: clamp(22px, 4.5vw, 46px);
+      border-radius: var(--radius-xl);
+    }
+    .privacy-main h1 {
+      margin: 14px 0 8px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2rem, 4.6vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+    .privacy-main h1 em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold-strong);
+    }
+    .privacy-main h2 {
+      margin: 26px 0 8px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.35rem;
+      line-height: 1.25;
+      color: var(--gold-strong);
+    }
+    .privacy-main p,
+    .privacy-main li {
+      color: var(--ink-soft);
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+    .privacy-main p {
+      margin: 0 0 10px;
+    }
+    .privacy-main ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    .privacy-main li {
+      margin-bottom: 6px;
+    }
+    .privacy-main a {
+      color: var(--gold-strong);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .privacy-meta {
+      margin-bottom: 22px;
+      color: var(--ink-muted);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+    .privacy-back {
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true">
+    <div class="aurora aurora--one"></div>
+    <div class="aurora aurora--two"></div>
+    <div class="aurora aurora--three"></div>
+    <div class="page-bg__stars"></div>
+    <div class="page-bg__vignette"></div>
+  </div>
+
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Пирамида — вернуться в игру">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none">
+            <path d="M22 5 39 37H5L22 5Z" fill="url(#privacyBrandFill)" fill-opacity=".2" stroke="url(#privacyBrandStroke)" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M13.4 21h17.2M9.1 29h25.8" stroke="url(#privacyBrandStroke)" stroke-width="1.3" stroke-opacity=".7"/>
+            <path d="m22 2.8.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z" fill="#ffe2a4"/>
+            <defs>
+              <linearGradient id="privacyBrandFill" x1="22" y1="5" x2="22" y2="37" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffe3a6"/><stop offset="1" stop-color="#c59043"/>
+              </linearGradient>
+              <linearGradient id="privacyBrandStroke" x1="7" y1="7" x2="37" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffe7b4"/><stop offset="1" stop-color="#d5a154"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Пирамида</span>
+          <span class="brand__sub">новогодняя игра</span>
+        </span>
+      </a>
+    </header>
+
+    <main class="privacy-main glass">
+      <p class="eyebrow">Документы</p>
+      <h1>Политика <em>конфиденциальности</em></h1>
+      <p class="privacy-meta">Редакция от 30 декабря 2026 года. Относится к игре «Пирамида» для Android (RuStore) и к её веб-версии.</p>
+
+      <p>Игра «Пирамида» — новогодняя словесная головоломка. Мы уважаем приватность и построили игру так, чтобы для неё не требовались аккаунты, серверы и передача личных данных.</p>
+
+      <h2>1. Какие данные мы собираем</h2>
+      <p><strong>Мы не собираем, не храним на серверах, не передаём и не продаём персональные данные.</strong> В игре нет регистрации, входа через социальные сети, аналитики, рекламных сетей и сторонних трекеров.</p>
+
+      <h2>2. Данные, которые остаются на устройстве</h2>
+      <p>Чтобы игра запоминала достижения, на устройстве локально сохраняются:</p>
+      <ul>
+        <li>рекорды, звёзды и статус прохождения тем;</li>
+        <li>настройка звука.</li>
+      </ul>
+      <p>Эти сведения хранятся в локальном хранилище браузера или WebView (`localStorage`) и не покидают ваше устройство. Их можно удалить в любой момент, очистив данные приложения или сайта.</p>
+
+      <h2>3. Разрешения и функции устройства</h2>
+      <ul>
+        <li><strong>Вибрация.</strong> Используется только для короткого отклика при открытии слов, подсказках и ошибках. Отключить можно в настройках устройства.</li>
+        <li><strong>«Поделиться».</strong> При нажатии кнопки «Поделиться» открывается системное меню устройства. Мы не получаем информацию о том, куда и кому вы отправили результат.</li>
+        <li>Игра не запрашивает доступ к камере, микрофону, геолокации, контактам, файлам и не использует push-уведомления.</li>
+      </ul>
+
+      <h2>4. Передача данных третьим лицам</h2>
+      <p>Мы не передаём данные третьим лицам, поскольку не собираем их. Магазин приложений (RuStore) может обрабатывать технические данные об установке и обновлениях по собственным правилам — мы не имеем доступа к персональным данным пользователей магазина.</p>
+
+      <h2>5. Дети</h2>
+      <p>Игра не содержит нежелательного контента, не ведёт сбор данных и не показывает рекламу. Возрастная маркировка указана в карточке приложения.</p>
+
+      <h2>6. Изменения политики</h2>
+      <p>Актуальная редакция всегда доступна на этой странице. При изменении способов обработки данных мы обновим текст и дату редакции.</p>
+
+      <h2>7. Контакты</h2>
+      <p>По вопросам, связанным с игрой и конфиденциальностью, можно связаться с разработчиком через контакты, указанные в карточке приложения «Пирамида» в RuStore (электронная почта, группа ВК или сайт).</p>
+
+      <div class="privacy-back">
+        <a class="btn btn--ghost btn--sm" href="index.html">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-left"></use></svg>
+          Вернуться в игру
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <!-- SVG-спрайт с минимальным набором иконок -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24">
+        <path d="M19.5 12h-15M11 5.5 4.5 12 11 18.5"/>
+      </symbol>
+    </defs>
+  </svg>
+</body>
+</html>

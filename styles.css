@@ -106,6 +106,8 @@ html {
   scroll-behavior: smooth;
   scrollbar-color: rgba(243, 200, 120, 0.35) rgba(5, 11, 23, 0.9);
   scrollbar-width: thin;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -120,6 +122,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   overflow-x: clip;
+  overscroll-behavior-y: contain;
 }
 
 body.modal-open {
@@ -141,8 +144,13 @@ button, input {
 }
 
 button {
+  touch-action: manipulation;
   -webkit-user-select: none;
   user-select: none;
+}
+
+a {
+  touch-action: manipulation;
 }
 
 a {
@@ -314,6 +322,10 @@ svg {
   margin: 0 auto;
   display: flex;
   flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
 }
 
 .topbar {
@@ -1317,6 +1329,23 @@ svg {
   color: var(--ink-muted);
   font-size: 12px;
   line-height: 1.5;
+}
+.menu-footer__links {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+.menu-footer a {
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-color: rgba(243, 200, 120, 0.42);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+.menu-footer a:hover {
+  color: var(--gold-strong);
+  text-decoration-color: var(--gold-strong);
 }
 
 /* ==========================================================================
@@ -2369,7 +2398,7 @@ svg {
   z-index: 300;
   display: grid;
   place-items: center;
-  padding: 18px;
+  padding: calc(18px + env(safe-area-inset-top, 0px)) calc(18px + env(safe-area-inset-right, 0px)) calc(18px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px));
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.28s ease, visibility 0s linear 0.28s;
@@ -2389,8 +2418,8 @@ svg {
 .modal__dialog {
   position: relative;
   width: min(100%, 560px);
-  max-height: calc(100vh - 28px);
-  max-height: calc(100dvh - 28px);
+  max-height: calc(100vh - 36px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  max-height: calc(100dvh - 36px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
   overflow-y: auto;
   padding: clamp(26px, 4.2vw, 40px);
   border-radius: var(--radius-xl);
@@ -2467,6 +2496,13 @@ svg {
   justify-content: center;
   gap: 10px;
   margin-top: 24px;
+}
+.result .modal-actions {
+  gap: 8px;
+}
+.result .modal-actions .btn {
+  padding: 13px 18px;
+  font-size: 13.5px;
 }
 
 .rules-list {
@@ -3497,13 +3533,13 @@ svg {
     width: min(100% - 20px, 470px);
   }
   .modal {
-    padding: 10px;
+    padding: calc(10px + env(safe-area-inset-top, 0px)) calc(10px + env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) calc(10px + env(safe-area-inset-left, 0px));
   }
   .modal__dialog {
     padding: 25px 18px 21px;
     border-radius: 25px;
-    max-height: calc(100vh - 20px);
-    max-height: calc(100dvh - 20px);
+    max-height: calc(100vh - 20px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 20px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
   }
   .modal__close {
     top: 10px;

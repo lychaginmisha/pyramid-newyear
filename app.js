@@ -264,6 +264,16 @@
     return TOPICS.find((topic) => topic.id === topicId) || null;
   }
 
+  function haptic(kind = 'light') {
+    try {
+      if (window.PyramidNative && typeof window.PyramidNative.haptic === 'function') {
+        window.PyramidNative.haptic(kind);
+      }
+    } catch (error) {
+      // На веб-версии и при отсутствии плагина вибрация просто не срабатывает.
+    }
+  }
+
   function getFirstLetter(word) {
     return Array.from(word)[0] || '';
   }
@@ -1014,7 +1024,11 @@
           <div class="modal-actions">
             <button class="btn btn--primary" type="button" data-action="replay" data-autofocus>
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-refresh"></use></svg>
-              Пройти ещё раз
+              Ещё раз
+            </button>
+            <button class="btn btn--ghost" type="button" data-action="share">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-share"></use></svg>
+              Поделиться
             </button>
             <button class="btn btn--ghost" type="button" data-action="topics">
               Другая тема
@@ -1065,6 +1079,49 @@
         </div>`;
       openModal({ html, wide: missed.length >= 5, dismissible: false });
     }
+  }
+
+  async function shareResult() {
+    if (!state) return;
+    const topic = getTopic(state.topicId);
+    if (!topic) return;
+    const title = 'Новогодняя пирамида';
+    const text = `«Пирамида»: тема «${topic.title}» разгадана! 10 из 10 слов, ${state.score} из ${MAX_SCORE} очков. Попробуйте и вы!`;
+    const hosted = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+      && !['localhost', '127.0.0.1'].includes(window.location.hostname);
+    const url = hosted ? window.location.href : '';
+
+    let shared = false;
+    const nativeBridge = window.PyramidNative;
+    if (nativeBridge && typeof nativeBridge.share === 'function') {
+      try {
+        shared = await nativeBridge.share({ title, text, url });
+      } catch (error) {
+        shared = false;
+      }
+    } else if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title, text, ...(url ? { url } : {}) });
+        shared = true;
+      } catch (error) {
+        if (error && error.name === 'AbortError') return;
+      }
+    }
+
+    if (shared) return;
+
+    const copyText = [text, url].filter(Boolean).join(' ');
+    try {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        await navigator.clipboard.writeText(copyText);
+        showToast('success', 'Результат скопирован', 'Вставьте его в чат или социальную сеть.');
+        announce('Результат скопирован в буфер обмена.');
+        return;
+      }
+    } catch (error) {
+      // Буфер обмена может быть недоступен — покажем текст для ручного копирования.
+    }
+    showToast('info', 'Поделитесь результатом', copyText, 6500);
   }
 
   /* ========================================================================
@@ -1581,6 +1638,7 @@
     updateBoardProgress(true);
     renderClueCard();
     burstFromCell(rect, answer.rank);
+    haptic('light');
     return true;
   }
 
@@ -1650,6 +1708,7 @@
     restartShake();
     els.guessInput.value = '';
     playSound('wrong');
+    haptic('warning');
 
     if (state.lives > 0) {
       const leftLabel = `${state.lives} ${plural(state.lives, ['жизнь', 'жизни', 'жизней'])}`;
@@ -1828,6 +1887,7 @@
     }
 
     playSound('hint');
+    haptic('light');
     if (type === 'letter') {
       const firstLetter = getFirstLetter(answer.word);
       showToast('hint', 'Первая буква открыта', `Слово на ${answer.rank} месте начинается на «${firstLetter}». Очки за него сохраняются в полном объёме.`, 4200);
@@ -1889,6 +1949,7 @@
       writeStore();
       renderTopics();
       playSound('win');
+      haptic('success');
       FX.celebrate();
       window.setTimeout(() => {
         if (state && state.token === token) openResultModal(true);
@@ -1905,6 +1966,7 @@
       writeStore();
       renderTopics();
       playSound('lose');
+      haptic('error');
       window.setTimeout(() => {
         if (state && state.token === token) openResultModal(false);
       }, prefersReducedMotion() ? 180 : 950);
@@ -1992,6 +2054,8 @@
       } else if (action === 'replay') {
         const topicId = state ? state.topicId : null;
         if (topicId) startGame(topicId);
+      } else if (action === 'share') {
+        shareResult();
       } else if (action === 'topics') {
         goToMenu({ scrollToThemes: true });
       }
@@ -2040,6 +2104,34 @@
   }
 
   /* ========================================================================
+     Системная кнопка «Назад» на Android
+     ======================================================================== */
+
+  function handleNativeBack() {
+    if (els.modal.classList.contains('is-open')) {
+      if (modalState.dismissible) closeModal();
+      return true;
+    }
+    if (state && state.hintMode && !state.finished) {
+      cancelHintMode();
+      return true;
+    }
+    if (!els.screenGame.hidden) {
+      if (isGameInProgress()) {
+        openLeaveConfirm(els.menuBtn);
+      } else {
+        goToMenu({ scrollToThemes: true });
+      }
+      return true;
+    }
+    if (window.scrollY > 24) {
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+      return true;
+    }
+    return false;
+  }
+
+  /* ========================================================================
      Инициализация
      ======================================================================== */
 
@@ -2052,6 +2144,7 @@
     updateSoundUI();
     renderTopics();
     showScreen('menu');
+    window.PyramidHandleBack = handleNativeBack;
   }
 
   if (document.readyState === 'loading') {
